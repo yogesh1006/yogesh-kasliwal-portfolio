@@ -20,26 +20,16 @@ const mono = JetBrains_Mono({
   variable: "--font-mono",
 });
 
+const title = "Yogesh Kasliwal — Senior Full Stack Engineer";
+const description =
+  "Pune-based Senior Full Stack Engineer with 6.5+ years in IT. Explore my work in Node.js API optimization, automation and reusable React interfaces.";
+
 export const metadata: Metadata = {
-  title: "Yogesh Kasliwal — React.js Developer",
-  description:
-    "React.js Developer with 5+ years building enterprise-scale, accessible, high-performance web applications. Currently Senior Analyst at Accenture.",
-  keywords: [
-    "Yogesh Kasliwal",
-    "React Developer",
-    "Frontend Developer",
-    "React.js",
-    "TypeScript",
-    "Redux Toolkit",
-    "Pune",
-  ],
+  title,
+  description,
+  keywords: ["Yogesh Kasliwal", "Full Stack Engineer", "React.js", "TypeScript", "Node.js", "Express.js", "MySQL", "MongoDB", "Pune"],
   authors: [{ name: "Yogesh Kasliwal" }],
-  openGraph: {
-    title: "Yogesh Kasliwal — React.js Developer",
-    description:
-      "React.js Developer with 5+ years building enterprise-scale, accessible, high-performance web applications.",
-    type: "website",
-  },
+  openGraph: { title, description, type: "website" },
 };
 
 export default function RootLayout({

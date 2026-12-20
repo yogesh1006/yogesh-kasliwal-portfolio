@@ -6,26 +6,26 @@ const roles = [
 		location: "Pune",
 		color: "bg-coral",
 		bullets: [
-			"Led frontend development for a large-scale enterprise platform spanning event planning, tracking, studio, and activity management, used across multiple business teams.",
-			"Built secure, high-performance RBAC-based dashboards, integrating backend entitlements and enforcing access control at route, feature, and component levels.",
-			"Designed and maintained a shared component library that improved UI consistency and accelerated development efficiency by 30% across teams.",
-			"Developed WCAG 2.1-aligned, responsive React.js applications using modern CSS, Redux, and Context API for seamless cross-browser experiences.",
-			"Improved frontend performance by 40% through lazy loading, code splitting, memoization, tree shaking, and Redux/bundle optimization.",
-			"Streamlined workflows via modular frontend architecture, CI/CD automation, and unit testing, boosting delivery speed by 30%.",
+			"Build infrastructure monitoring features across Node.js, Express and React. The dashboard brings virtual machines, load balancers and network device status into one view.",
+			"Build REST endpoints that use cloud SDKs to retrieve resource inventory and status. Handle external service errors, cancel requests with AbortController and use parameterized SQL and MySQL transactions for database updates.",
+			"Automated backup rotation with scheduled jobs and added live download progress to the dashboard. Co-developed reusable AG Grid components for infrastructure data.",
+			"On the event and studio management platform, improved frontend performance by 40% with code splitting, lazy loading and memoization. Reusable components, custom hooks and shared TypeScript types improved development efficiency by 30%.",
+			"Implemented role-based access, JWT refresh and automatic session expiry. Review code and investigate production issues with React Profiler and Chrome DevTools.",
 		],
 	},
 	{
 		company: "Capgemini",
-		title: "Professional 1",
+		title: "Professional",
 		dates: "Nov 2021 – Jul 2024",
 		location: "Pune",
 		color: "bg-indigo",
 		bullets: [
-			"Migrated legacy frontend workflows to a modern Atomic design system for high-volume financial transactions using React.js, Redux, and TypeScript.",
-			"Developed dynamic, multi-step investment forms with Formik and Yup for validation and a smoother user experience.",
-			"Improved UI performance by 35% through lazy loading, code splitting, and optimized rendering — achieving 90%+ Lighthouse scores.",
-			"Authored unit and integration test suites with Jest and React Testing Library for 20+ reusable components, raising code coverage by 85%.",
-			"Collaborated cross-functionally in an Agile/Scrum environment using Git & Bitbucket across design, backend, and technology teams.",
+			"Used React, TypeScript and Redux to modernize systematic investment plans (SIPs), redemptions and fund switches for ICICI Prudential Mutual Fund.",
+			"Applied Atomic Design to build reusable components that kept investment forms consistent across workflows.",
+			"Built multi-step forms with Formik and Yup and connected them to REST APIs for onboarding, identity verification (KYC) and transactions.",
+			"Improved UI performance by 35% and achieved Lighthouse scores of 90% or higher through lazy loading, code splitting and rendering optimizations.",
+			"Wrote unit and integration tests for 20+ reusable components with Jest and React Testing Library, achieving 85% test coverage.",
+			"Worked with designers, backend engineers and QA to validate each investment workflow before release.",
 		],
 	},
 	{
@@ -35,8 +35,9 @@ const roles = [
 		location: "Mumbai",
 		color: "bg-mint",
 		bullets: [
-			"Developed scalable, accessible, and secure web interfaces with a focus on cross-platform consistency.",
-			"Managed the full UI testing suite and regression cycles, ensuring high-quality deployments and rapid bug resolution.",
+			"Built responsive interfaces with HTML5, CSS3 and JavaScript.",
+			"Performed functional, integration, regression and cross-browser testing for enterprise releases. Documented defects and verified fixes with engineering teams.",
+			"Tested telecom recharges in the CRM and manually verified charges for new offers and discounts using SQL and call detail records (CDRs).",
 		],
 	},
 ];
@@ -44,9 +45,9 @@ const roles = [
 export default function Experience() {
 	return (
 		<section id="experience" className="mx-auto max-w-6xl px-6 py-20">
-			<span className="tag-chip bg-indigo text-ink">&lt;Experience /&gt;</span>
+			<span className="tag-chip bg-indigo text-white">&lt;Experience /&gt;</span>
 			<h2 className="mt-6 font-display text-3xl font-semibold text-ink md:text-4xl">
-				Where I&apos;ve built things
+				Professional experience
 			</h2>
 
 			<div className="mt-12 space-y-10">
@@ -58,7 +59,7 @@ export default function Experience() {
 						<div>
 							<span
 								className={`tag-chip ${r.color} ${
-									r.color === "bg-indigo" ? "text-black" : "text-ink"
+									r.color === "bg-indigo" ? "text-white" : "text-ink"
 								}`}
 							>
 								{r.dates}

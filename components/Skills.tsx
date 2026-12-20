@@ -1,67 +1,61 @@
 const groups = [
-	{
-		label: "Languages & Frameworks",
-		color: "bg-coral text-ink",
-		items: [
-			"JavaScript (ES6+)",
-			"TypeScript",
-			"HTML5",
-			"CSS3",
-			"React.js",
-			"Redux Toolkit",
-			"Context API",
-			"Node.js",
-			"Express",
-			"REST APIs",
-		],
-	},
-	{
-		label: "Databases",
-		color: "bg-indigo text-ink",
-		items: ["MongoDB", "MySQL"],
-	},
-	{
-		label: "Testing",
-		color: "bg-amber text-ink",
-		items: ["Jest", "React Testing Library", "Integration Testing"],
-	},
-	{
-		label: "DevOps & Tools",
-		color: "bg-mint text-ink",
-		items: ["Git", "GitHub", "Chrome DevTools", "CI/CD", "Docker"],
-	},
-	{
-		label: "AI Skills",
-		color: "bg-ink text-ink",
-		items: ["AI-assisted development", "Claude", "GitHub Copilot", "LLMs"],
-	},
+  {
+    label: "Backend",
+    color: "bg-mint",
+    items: ["Node.js", "Express.js", "REST APIs", "Cloud SDK integration", "Server-Sent Events"],
+  },
+  {
+    label: "Frontend",
+    color: "bg-coral",
+    items: ["React", "TypeScript", "JavaScript", "Next.js", "Redux Toolkit"],
+  },
+  {
+    label: "Databases",
+    color: "bg-amber",
+    items: ["MySQL", "MongoDB"],
+  },
+  {
+    label: "AI & retrieval",
+    color: "bg-indigo text-white",
+    items: ["Python", "LangChain", "RAG", "ChromaDB"],
+  },
+  {
+    label: "Authentication & access",
+    color: "bg-coral",
+    items: ["JWT", "RBAC"],
+  },
+  {
+    label: "Testing & delivery",
+    color: "bg-mint",
+    items: ["Jest", "React Testing Library", "Git", "CI/CD"],
+  },
 ];
 
 export default function Skills() {
-	return (
-		<section id="skills" className="mx-auto max-w-6xl px-6 py-20">
-			<span className="tag-chip bg-mint text-ink">&lt;Skills /&gt;</span>
-			<h2 className="mt-6 font-display text-3xl font-semibold text-ink md:text-4xl">
-				Toolbox
-			</h2>
+  return (
+    <section id="skills" className="mx-auto max-w-6xl px-6 py-20">
+      <span className="tag-chip bg-mint text-ink">&lt;Skills /&gt;</span>
+      <h2 className="mt-6 font-display text-3xl font-semibold text-ink md:text-4xl">
+        Toolbox
+      </h2>
 
-			<div className="mt-10 space-y-8">
-				{groups.map((g) => (
-					<div key={g.label}>
-						<span className={`tag-chip ${g.color}`}>{g.label}</span>
-						<div className="mt-4 flex flex-wrap gap-3">
-							{g.items.map((item) => (
-								<span
-									key={item}
-									className="rounded-lg border-2 border-ink bg-surface px-3 py-1.5 font-mono text-sm text-ink"
-								>
-									{item}
-								</span>
-							))}
-						</div>
-					</div>
-				))}
-			</div>
-		</section>
-	);
+      <div className="mt-10 grid gap-8 md:grid-cols-2">
+        {groups.map(({ label, color, items }) => (
+          <div key={label}>
+            <h3 className={`tag-chip ${color}`}>{label}</h3>
+            <ul className="mt-4 flex flex-wrap gap-2">
+              {items.map((item) => (
+                <li
+                  key={item}
+                  className="rounded-lg border-2 border-ink bg-surface px-3 py-1.5 font-mono text-sm text-ink"
+                >
+                  {item}
+                </li>
+              ))}
+            </ul>
+          </div>
+        ))}
+      </div>
+    </section>
+  );
 }

@@ -1,6 +1,8 @@
 import Nav from "@/components/Nav";
 import Hero from "@/components/Hero";
 import Stats from "@/components/Stats";
+import Expertise from "@/components/Expertise";
+import Decisions from "@/components/Decisions";
 import Experience from "@/components/Experience";
 import Projects from "@/components/Projects";
 import Skills from "@/components/Skills";
@@ -13,7 +15,9 @@ export default function Home() {
       <Nav />
       <Hero />
       <Stats />
+      <Expertise />
       <Experience />
+      <Decisions />
       <Projects />
       <Skills />
       <Education />

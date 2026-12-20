@@ -4,6 +4,13 @@
 
 html {
   scroll-behavior: smooth;
+  scroll-padding-top: 5rem;
+}
+
+@media (max-width: 767px) {
+  html {
+    scroll-padding-top: 8.5rem;
+  }
 }
 
 body {
@@ -36,7 +43,6 @@ body {
   border-radius: 0.5rem;
   border: 2px solid #14161F;
   box-shadow: 3px 3px 0 0 rgba(20, 22, 31, 1);
-  background: #FFFFFF;
   white-space: nowrap;
 }
 

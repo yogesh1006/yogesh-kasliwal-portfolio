@@ -16,9 +16,8 @@ Then open http://localhost:3000
 
 - Hero, stats, experience (Accenture / Capgemini / TCS), skills, education,
   and contact — all pulled from your resume.
-- **Projects are placeholders.** Open `components/Projects.tsx` and replace
-  the `name`, `description`, `stack`, `live`, and `code` fields for each of
-  your 3 real projects (add or remove cards as needed).
+- Projects include Make My Marriage and LLM File Assistant. Edit the project
+  descriptions and technology lists in `components/Projects.tsx`.
 
 ## Where everything lives
 
@@ -31,11 +30,13 @@ components/
   Nav.tsx        → sticky nav bar
   Hero.tsx       → headline + code-card signature element
   Stats.tsx      → key metrics strip
+  Expertise.tsx  → engineering expertise cards
+  Decisions.tsx  → expandable decisions and design proposals
   Experience.tsx → work history timeline
-  Projects.tsx   → project cards (EDIT THIS ONE)
+  Projects.tsx   → project cards
   Skills.tsx     → grouped skill chips
   Education.tsx  → degree
-  Contact.tsx    → email / phone / LinkedIn / GitHub + footer
+  Contact.tsx    → email / LinkedIn / GitHub + footer
 ```
 
 ## Customizing

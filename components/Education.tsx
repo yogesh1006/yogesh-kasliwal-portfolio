@@ -10,7 +10,7 @@ export default function Education() {
           Walchand Institute of Technology, Solapur
         </p>
         <p className="mt-1 font-mono text-sm text-muted">
-          Jun 2015 – May 2019
+          2015 – 2019
         </p>
       </div>
     </section>
