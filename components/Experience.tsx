@@ -35,9 +35,9 @@ const roles = [
 		location: "Mumbai",
 		color: "bg-mint",
 		bullets: [
-			"Built responsive interfaces with HTML5, CSS3 and JavaScript.",
-			"Performed functional, integration, regression and cross-browser testing for enterprise releases. Documented defects and verified fixes with engineering teams.",
-			"Tested telecom recharges in the CRM and manually verified charges for new offers and discounts using SQL and call detail records (CDRs).",
+			"Built responsive web interfaces with HTML5, CSS3 and JavaScript, focusing on consistent layouts and behavior across browsers.",
+			"Tested user flows across browsers, documented UI defects and worked with developers to verify fixes through regression testing.",
+			"Validated telecom recharge and discount scenarios in the CRM, using SQL and call detail records (CDRs) to check billing accuracy.",
 		],
 	},
 ];
